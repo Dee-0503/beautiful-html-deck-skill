@@ -1,0 +1,7 @@
+beautiful-html-deck-output/
+previews/
+decks/
+*.pdf
+*.pptx
+.DS_Store
+node_modules/
